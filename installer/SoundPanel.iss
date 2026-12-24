@@ -45,7 +45,6 @@ RestartApplications=no
 Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "turkish"; MessagesFile: "compiler:Languages\Turkish.isl"
 Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
-Name: "chinesesimp"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"
 
 [Tasks]
 Name: "vbcable"; Description: "Install VB-CABLE virtual audio driver (VB-Audio donationware; restart may be required)"; GroupDescription: "Optional audio driver:"; Flags: checkedonce
