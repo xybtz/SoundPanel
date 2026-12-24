@@ -15,9 +15,9 @@ SoundPanel is a Windows desktop audio panel for controlling playback, routing au
 
 ## Download and install
 
-Download the latest `SoundPanelSetup-*.zip` from [GitHub Releases](https://github.com/xybtz/SoundPanel/releases), extract it, and run the included setup. The installer is self-contained and does not require a separate .NET runtime. During setup, you can choose whether to install VB-CABLE. The driver installer may ask for administrator permission and Windows may ask for a restart.
+Download the latest `SoundPanelSetup-*.zip` from [GitHub Releases](https://github.com/xybtz/SoundPanel/releases), extract it, and run the included setup. The installer is self-contained and does not require a separate .NET runtime. During setup, you can choose whether to install VB-CABLE. If selected, the installer downloads the driver from VB-Audio's official host and verifies its SHA-256 before running it. Internet access is required for this optional step; the driver installer may ask for administrator permission and Windows may ask for a restart.
 
-VB-CABLE is published by VB-Audio and is donationware. The installer keeps the vendor package intact and shows the VB-Audio source and licensing links. You can also install it separately from [vb-audio.com/Cable](https://vb-audio.com/Cable/).
+VB-CABLE is published by VB-Audio and is donationware. The installer downloads the vendor package only when you select the driver option and shows the VB-Audio source and licensing links. You can also install it separately from [vb-audio.com/Cable](https://vb-audio.com/Cable/).
 
 New Windows downloads may show a SmartScreen reputation warning while the release builds reputation. Check that the file came from this repository's Releases page before proceeding.
 
@@ -29,7 +29,7 @@ Requirements: .NET 10 SDK, Windows, and Inno Setup 7.
 pwsh -File .\scripts\prepare-release.ps1
 ```
 
-The script publishes a self-contained Windows x64 app, downloads VB-CABLE Driver Pack 46 from the official VB-Audio host, verifies its SHA-256 hash, and builds the installer. The driver package is kept in ignored build output and is not committed to the source repository.
+The script publishes a self-contained Windows x64 app and builds the installer. VB-CABLE Driver Pack 46 is downloaded by the installer from the official VB-Audio host only when selected, then checked against its pinned SHA-256 hash. The package is not committed to the source repository or embedded in the setup executable.
 
 ## Contributing
 
@@ -38,3 +38,7 @@ Issues and pull requests are welcome. Please include Windows version, app versio
 ## License
 
 SoundPanel source code is available under the [MIT License](LICENSE). Third-party components have their own licenses; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## Code signing
+
+Current installers are unsigned while we prepare an application for the free SignPath Foundation open-source program. Signing requires acceptance and may not immediately remove every SmartScreen warning. See the [code signing policy](CODE_SIGNING.md).

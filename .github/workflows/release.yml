@@ -36,12 +36,16 @@ jobs:
           $installer = "build/installer/SoundPanelSetup-$version.exe"
           $archive = "build/installer/SoundPanelSetup-$version.zip"
           Compress-Archive -LiteralPath $installer -DestinationPath $archive -CompressionLevel Optimal
+          $checksum = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$checksum  $(Split-Path -Leaf $archive)" | Set-Content -Encoding ascii "$archive.sha256"
 
       - name: Upload installer artifact
         uses: actions/upload-artifact@v4
         with:
           name: SoundPanelSetup
-          path: build/installer/SoundPanelSetup-*.zip
+          path: |
+            build/installer/SoundPanelSetup-*.zip
+            build/installer/SoundPanelSetup-*.zip.sha256
           if-no-files-found: error
 
       - name: Create GitHub release
@@ -51,4 +55,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $version = $env:GITHUB_REF_NAME.TrimStart('v')
-          gh release create $env:GITHUB_REF_NAME "build/installer/SoundPanelSetup-$version.zip" --title "SoundPanel $version" --generate-notes
+          gh release create $env:GITHUB_REF_NAME "build/installer/SoundPanelSetup-$version.zip" "build/installer/SoundPanelSetup-$version.zip.sha256" --title "SoundPanel $version" --generate-notes

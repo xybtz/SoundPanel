@@ -15,9 +15,9 @@ SoundPanel 是一款 Windows 桌面音频控制应用，可调节播放和麦克
 
 ## 下载与安装
 
-请从 [GitHub Releases](https://github.com/xybtz/SoundPanel/releases) 下载最新的 `SoundPanelSetup-*.zip`，解压后运行其中的安装程序。安装程序已包含所需的 .NET 组件，无需另外安装 .NET Runtime。安装过程中可以选择是否安装 VB-CABLE。驱动安装程序可能会请求管理员权限，Windows 也可能提示重新启动。
+请从 [GitHub Releases](https://github.com/xybtz/SoundPanel/releases) 下载最新的 `SoundPanelSetup-*.zip`，解压后运行其中的安装程序。安装程序已包含所需的 .NET 组件，无需另外安装 .NET Runtime。安装过程中可以选择是否安装 VB-CABLE。选择安装后，安装程序会从 VB-Audio 官方服务器下载驱动，并在运行前验证其 SHA-256。此步骤需要联网。驱动安装程序可能会请求管理员权限，Windows 也可能提示重新启动。
 
-VB-CABLE 由 VB-Audio 发布，采用 donationware（捐赠支持）模式。安装程序使用未经修改的厂商软件包，并在安装向导中提供来源和许可信息。你也可以从 [vb-audio.com/Cable](https://vb-audio.com/Cable/) 单独获取驱动。
+VB-CABLE 由 VB-Audio 发布，采用 donationware（捐赠支持）模式。只有选择安装驱动时，安装程序才会下载厂商软件包；安装向导会提供来源和许可信息。你也可以从 [vb-audio.com/Cable](https://vb-audio.com/Cable/) 单独获取驱动。
 
 Windows 对新发布的下载文件可能显示 SmartScreen 信誉提示。运行前请确认文件来自本项目的 [Releases](https://github.com/xybtz/SoundPanel/releases) 页面。
 
@@ -29,7 +29,7 @@ Windows 对新发布的下载文件可能显示 SmartScreen 信誉提示。运�
 pwsh -File .\scripts\prepare-release.ps1
 ```
 
-脚本会发布适用于 Windows x64 的独立应用，从 VB-Audio 官方服务器下载 VB-CABLE Driver Pack 46、验证其 SHA-256，并生成安装程序。驱动包保存在 Git 忽略的 `build` 目录中，不会提交到源代码仓库。
+脚本会发布适用于 Windows x64 的独立应用并生成安装程序。只有用户选择安装驱动时，安装程序才会从 VB-Audio 官方服务器下载 VB-CABLE Driver Pack 46，并验证固定的 SHA-256。驱动包不会提交到源代码仓库或嵌入安装程序。
 
 ## 参与贡献
 
@@ -38,3 +38,7 @@ pwsh -File .\scripts\prepare-release.ps1
 ## 许可证
 
 SoundPanel 源代码采用 [MIT 许可证](LICENSE)。第三方组件可能使用各自的许可协议，详情请参阅 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+## 代码签名
+
+我们正在准备申请 SignPath Foundation 的免费开源签名项目，目前发布的安装程序尚未签名。签名需要项目申请获批，也不保证所有 SmartScreen 提示会立即消失。详情请参阅[代码签名政策](CODE_SIGNING.md)。
