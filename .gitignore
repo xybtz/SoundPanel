@@ -1,0 +1,11 @@
+.dotnet-cli/
+bin/
+obj/
+build/
+*.user
+*.suo
+*.pfx
+*.cer
+*.p12
+*.snk
+**/secrets.json
