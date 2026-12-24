@@ -15,7 +15,7 @@ SoundPanel; Windows bilgisayarda çıkış sesini ve mikrofon seviyesini ayarlam
 
 ## İndir ve kur
 
-En güncel `SoundPanelSetup-*.exe` dosyasını [GitHub Releases](https://github.com/xybtz/SoundPanel/releases) sayfasından indirebilirsin. Kurulum dosyası kendi .NET bileşenlerini içerir; ayrıca .NET Runtime kurman gerekmez. Kurulum sırasında VB-CABLE sürücüsünü yüklemeyi seçebilirsin. Sürücü kurulumu yönetici izni isteyebilir ve Windows yeniden başlatma talep edebilir.
+En güncel `SoundPanelSetup-*.zip` dosyasını [GitHub Releases](https://github.com/xybtz/SoundPanel/releases) sayfasından indirip çıkart; içindeki kurulum dosyasını çalıştır. Kurulum dosyası kendi .NET bileşenlerini içerir; ayrıca .NET Runtime kurman gerekmez. Kurulum sırasında VB-CABLE sürücüsünü yüklemeyi seçebilirsin. Sürücü kurulumu yönetici izni isteyebilir ve Windows yeniden başlatma talep edebilir.
 
 VB-CABLE, VB-Audio tarafından yayımlanan bağış destekli bir yazılımdır. Kurulumda üreticinin orijinal paketi kullanılır; kaynak ve lisans bilgileri yükleyicide gösterilir. Sürücüyü ayrıca [vb-audio.com/Cable](https://vb-audio.com/Cable/) adresinden edinebilirsin.
 

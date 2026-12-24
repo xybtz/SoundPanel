@@ -29,11 +29,19 @@ jobs:
         shell: pwsh
         run: ./scripts/prepare-release.ps1
 
+      - name: Package installer as ZIP
+        shell: pwsh
+        run: |
+          $version = (Select-String -Path SoundPanelUltra.csproj -Pattern '<Version>([^<]+)</Version>').Matches[0].Groups[1].Value
+          $installer = "build/installer/SoundPanelSetup-$version.exe"
+          $archive = "build/installer/SoundPanelSetup-$version.zip"
+          Compress-Archive -LiteralPath $installer -DestinationPath $archive -CompressionLevel Optimal
+
       - name: Upload installer artifact
         uses: actions/upload-artifact@v4
         with:
           name: SoundPanelSetup
-          path: build/installer/SoundPanelSetup-*.exe
+          path: build/installer/SoundPanelSetup-*.zip
           if-no-files-found: error
 
       - name: Create GitHub release
@@ -43,4 +51,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $version = $env:GITHUB_REF_NAME.TrimStart('v')
-          gh release create $env:GITHUB_REF_NAME "build/installer/SoundPanelSetup-$version.exe" --title "SoundPanel $version" --generate-notes
+          gh release create $env:GITHUB_REF_NAME "build/installer/SoundPanelSetup-$version.zip" --title "SoundPanel $version" --generate-notes

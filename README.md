@@ -15,7 +15,7 @@ SoundPanel is a Windows desktop audio panel for controlling playback, routing au
 
 ## Download and install
 
-Download the latest `SoundPanelSetup-*.exe` from [GitHub Releases](https://github.com/xybtz/SoundPanel/releases). The installer is self-contained and does not require a separate .NET runtime. During setup, you can choose whether to install VB-CABLE. The driver installer may ask for administrator permission and Windows may ask for a restart.
+Download the latest `SoundPanelSetup-*.zip` from [GitHub Releases](https://github.com/xybtz/SoundPanel/releases), extract it, and run the included setup. The installer is self-contained and does not require a separate .NET runtime. During setup, you can choose whether to install VB-CABLE. The driver installer may ask for administrator permission and Windows may ask for a restart.
 
 VB-CABLE is published by VB-Audio and is donationware. The installer keeps the vendor package intact and shows the VB-Audio source and licensing links. You can also install it separately from [vb-audio.com/Cable](https://vb-audio.com/Cable/).
 

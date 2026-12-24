@@ -15,7 +15,7 @@ SoundPanel 是一款 Windows 桌面音频控制应用，可调节播放和麦克
 
 ## 下载与安装
 
-请从 [GitHub Releases](https://github.com/xybtz/SoundPanel/releases) 下载最新的 `SoundPanelSetup-*.exe`。安装程序已包含所需的 .NET 组件，无需另外安装 .NET Runtime。安装过程中可以选择是否安装 VB-CABLE。驱动安装程序可能会请求管理员权限，Windows 也可能提示重新启动。
+请从 [GitHub Releases](https://github.com/xybtz/SoundPanel/releases) 下载最新的 `SoundPanelSetup-*.zip`，解压后运行其中的安装程序。安装程序已包含所需的 .NET 组件，无需另外安装 .NET Runtime。安装过程中可以选择是否安装 VB-CABLE。驱动安装程序可能会请求管理员权限，Windows 也可能提示重新启动。
 
 VB-CABLE 由 VB-Audio 发布，采用 donationware（捐赠支持）模式。安装程序使用未经修改的厂商软件包，并在安装向导中提供来源和许可信息。你也可以从 [vb-audio.com/Cable](https://vb-audio.com/Cable/) 单独获取驱动。
 
