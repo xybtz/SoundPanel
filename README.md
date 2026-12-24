@@ -2,7 +2,7 @@
 
 SoundPanel is a Windows desktop audio panel for controlling playback, routing audio to a virtual microphone, playing named soundboard clips, and reducing microphone noise.
 
-[Türkçe sayfayı görüntüle · View this page in Turkish](README.tr.md)
+[Türkçe](README.tr.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
 ## Features
 

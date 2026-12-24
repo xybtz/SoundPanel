@@ -1,6 +1,6 @@
 # SoundPanel
 
-[English](README.md) · **Türkçe**
+[English](README.md) · **Türkçe** · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
 SoundPanel; Windows bilgisayarda çıkış sesini ve mikrofon seviyesini ayarlamak, sesleri sanal mikrofona yönlendirmek, ses panosu kullanmak ve mikrofon gürültüsünü azaltmak için hazırlanmış bir masaüstü uygulamasıdır.
 
