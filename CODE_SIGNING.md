@@ -2,7 +2,7 @@
 
 ## Current status
 
-SoundPanel release installers are not digitally signed yet. We are preparing an application to the SignPath Foundation's free open-source signing program. A release will be described as signed only after the application is accepted and its signature verifies successfully.
+SoundPanel release installers are not digitally signed. The SignPath Foundation declined our application because the project has not yet established enough public trust and visibility. We plan to reapply after building broader community adoption. A release will be described as signed only after an application is accepted and its signature verifies successfully.
 
 Official release files are published only on the [SoundPanel GitHub Releases page](https://github.com/xybtz/SoundPanel/releases). For each release, users should download from that page and check the version and SHA-256 listed with the release.
 

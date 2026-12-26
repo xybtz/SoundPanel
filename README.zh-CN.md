@@ -41,4 +41,4 @@ SoundPanel 源代码采用 [MIT 许可证](LICENSE)。第三方组件可能使�
 
 ## 代码签名
 
-我们正在准备申请 SignPath Foundation 的免费开源签名项目，目前发布的安装程序尚未签名。签名需要项目申请获批，也不保证所有 SmartScreen 提示会立即消失。详情请参阅[代码签名政策](CODE_SIGNING.md)。
+目前发布的安装程序尚未签名。SignPath Foundation 因 SoundPanel 尚未建立足够的社区采用度和公众知名度而拒绝了我们的申请。项目发展壮大后，我们计划重新申请。在此之前，请只从 [GitHub Releases](https://github.com/xybtz/SoundPanel/releases) 下载，并核对发布的 SHA-256。Windows 对新下载文件可能显示 SmartScreen 信誉警告。详情请参阅[代码签名政策](CODE_SIGNING.md)。

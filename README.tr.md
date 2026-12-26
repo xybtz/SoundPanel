@@ -41,4 +41,4 @@ SoundPanel kaynak kodu [MIT Lisansı](LICENSE) ile yayımlanır. Üçüncü tara
 
 ## Kod imzalama
 
-SignPath Foundation’ın ücretsiz açık kaynak imzalama programına başvuru hazırlarken mevcut kurulumlar imzasızdır. İmzalama, başvurunun kabul edilmesini gerektirir ve SmartScreen uyarılarının hemen kaybolmasını garanti etmez. Ayrıntılar için [kod imzalama politikasına](CODE_SIGNING.md) bak.
+Mevcut kurulum dosyaları imzasızdır. SignPath Foundation başvurumuzu, SoundPanel henüz yeterli topluluk kullanımı ve görünürlüğe ulaşmadığı için kabul etmedi. Proje büyüdüğünde yeniden başvuracağız. O zamana kadar dosyaları yalnızca [GitHub Releases](https://github.com/xybtz/SoundPanel/releases) sayfasından indirip yayımlanan SHA-256 değerini doğrula. Yeni indirmelerde SmartScreen itibar uyarısı çıkabilir. Ayrıntılar için [kod imzalama politikasına](CODE_SIGNING.md) bak.

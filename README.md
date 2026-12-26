@@ -41,4 +41,4 @@ SoundPanel source code is available under the [MIT License](LICENSE). Third-part
 
 ## Code signing
 
-Current installers are unsigned while we prepare an application for the free SignPath Foundation open-source program. Signing requires acceptance and may not immediately remove every SmartScreen warning. See the [code signing policy](CODE_SIGNING.md).
+Current installers are unsigned. The SignPath Foundation declined our application because SoundPanel has not yet built enough public adoption and visibility. We plan to reapply after the project has grown. Until then, download only from [GitHub Releases](https://github.com/xybtz/SoundPanel/releases) and verify the published SHA-256. New downloads may show a SmartScreen reputation warning. See the [code signing policy](CODE_SIGNING.md).
