@@ -55,7 +55,7 @@ Name: "{autoprograms}\SoundPanel"; Filename: "{app}\{#MainExecutable}"
 Name: "{autodesktop}\SoundPanel"; Filename: "{app}\{#MainExecutable}"; Tasks: desktopicon
 
 [Run]
-Filename: "{tmp}\SoundPanel-VBCABLE\VBCABLE_Setup_x64.exe"; Description: "Install VB-CABLE virtual audio driver (published by VB-Audio; donationware)"; Flags: postinstall waituntilterminated skipifsilent; Tasks: vbcable
+Filename: "{tmp}\SoundPanel-VBCABLE\VBCABLE_Setup_x64.exe"; Description: "Install VB-CABLE virtual audio driver (published by VB-Audio; donationware)"; Flags: postinstall waituntilterminated skipifsilent runascurrentuser; Tasks: vbcable
 Filename: "{app}\{#MainExecutable}"; Description: "Launch SoundPanel"; Flags: postinstall nowait skipifsilent
 
 [Code]
